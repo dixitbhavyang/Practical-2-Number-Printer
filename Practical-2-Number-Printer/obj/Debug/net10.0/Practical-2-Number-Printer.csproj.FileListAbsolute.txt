@@ -1,0 +1,14 @@
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\bin\Debug\net10.0\Practical-2-Number-Printer.exe
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\bin\Debug\net10.0\Practical-2-Number-Printer.deps.json
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\bin\Debug\net10.0\Practical-2-Number-Printer.runtimeconfig.json
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\bin\Debug\net10.0\Practical-2-Number-Printer.dll
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\bin\Debug\net10.0\Practical-2-Number-Printer.pdb
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\obj\Debug\net10.0\Practical-2-Number-Printer.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\obj\Debug\net10.0\Practical-2-Number-Printer.AssemblyInfoInputs.cache
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\obj\Debug\net10.0\Practical-2-Number-Printer.AssemblyInfo.cs
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\obj\Debug\net10.0\Practical-2-Number-Printer.csproj.CoreCompileInputs.cache
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\obj\Debug\net10.0\Practical-2-Number-Printer.dll
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\obj\Debug\net10.0\refint\Practical-2-Number-Printer.dll
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\obj\Debug\net10.0\Practical-2-Number-Printer.pdb
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\obj\Debug\net10.0\Practical-2-Number-Printer.genruntimeconfig.cache
+E:\Projects\Practical-2-Number-Printer\Practical-2-Number-Printer\obj\Debug\net10.0\ref\Practical-2-Number-Printer.dll
